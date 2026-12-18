@@ -1,7 +1,8 @@
-# QC Charts — Xbar-R and Attribute Charts
+# QC Charts — Xbar-R, Attribute Charts, and CUSUM
 
 Free quality-control chart programs by Brett Bensley and Mark Bensley,
-written in Gambas 3 for Linux.
+written in Gambas 3 for Linux. All three are modern remakes of
+control-chart programs we first wrote in BASIC in 1985-86.
 
 - **Xbar-R Chart** — a remake of a 1985 BASIC control-chart program.
   Stacked Xbar and R charts, control limits, run-rule flags, trial vs.
@@ -9,7 +10,13 @@ written in Gambas 3 for Linux.
   limits with Cp/Cpk, print chart and/or data, PNG and CSV export.
 - **Attribute Charts** — p, np, c, and u charts, with stepped limits when
   sample size or inspection area varies, plus the same run rules, locked
-  limits, exclusion, printing, and export.
+  limits, exclusion, printing, and export. We wrote an attribute chart
+  program back then too; this is its modern remake.
+- **CUSUM Chart** — tabular (algorithmic) CUSUM with reference value k,
+  decision interval h, and optional FIR head start; target and sigma
+  entered or estimated, trial vs. locked parameters, exclude-a-subgroup,
+  print/PNG/CSV export. We wrote and sold a CUSUM program in 1986; this
+  is its modern remake.
 
 Download the zip files from the **Releases** page. Each zip contains the
 compiled program, sample data, and a README with install/run instructions
