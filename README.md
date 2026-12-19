@@ -32,3 +32,8 @@ subsidiaries, or parent company, especially Simonton Windows,
 Masterbrand Cabinets, it's subsidiaries, or parent company,
 or by anyone who's use of this software will benefit any of the
 above listed!
+
+## Support
+
+Support the efforts by contributions to Venmo @Brett-Bensley-2, or
+PayPal https://www.paypal.me/BrettBensley or bdbensley@gmail.com
